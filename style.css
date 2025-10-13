@@ -33,7 +33,21 @@
  #hero .content {
             position: relative;
             z-index: 2;
-        }               
+        }        
+        
+ /* estilos section deportes*/
+
+    .sport-icon {
+        cursor: pointer;
+        transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    }
+
+    .sport-icon:hover {
+        transform: translateY(-5px); /* Levanta la caja 5px */
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important; /* Añade una sombra más pronunciada */
+    }
+        
+
         
 
 
