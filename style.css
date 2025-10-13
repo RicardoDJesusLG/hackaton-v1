@@ -67,3 +67,59 @@ h1{
     width: 100%;
     height: 3rem;
 }
+
+
+/* =============FOOTER HYDRO BOOST====================== */
+
+/* ----- Color de fondo principal del footer ----- */
+.bg-hydro {
+  background-color: #01413F; /* Verde oscuro característico de la marca Hydro Boost */
+}
+
+/* ----- Estilos generales de texto y enlaces ----- */
+footer a,
+footer span {
+  color: #ffffff; /* Todo el texto y los enlaces dentro del footer serán blancos */
+}
+
+/* ----- Títulos de secciones dentro del footer ----- */
+footer h5,
+footer h6 {
+  font-weight: 600; /* Negrita media para destacar los encabezados */
+  text-transform: uppercase; /* Convierte los títulos a mayúsculas */
+}
+
+/* ----- Separación entre los elementos de lista (categorías, por ejemplo) ----- */
+footer ul li {
+  margin-bottom: 4px; /* Espacio inferior entre cada ítem de lista */
+}
+
+/* ----- Ajustes generales para párrafos y listas ----- */
+footer p,
+footer li {
+  line-height: 1.4; /* Mejora la legibilidad del texto dentro del footer */
+  margin-bottom: 0.3rem; /* Espaciado uniforme entre párrafos */
+}
+
+/* ----- Estilo de la línea divisoria superior del pie de página ----- */
+hr {
+  border-color: rgba(255, 255, 255, 0.3); /* Línea sutil en tono blanco translúcido */
+}
+
+/* ----- Ajustes para pantallas pequeñas (móviles) ----- */
+@media (max-width: 576px) {
+  footer .container {
+    padding-left: 1rem;  /* Reduce el padding lateral para aprovechar mejor el espacio */
+    padding-right: 1rem;
+  }
+
+  footer h5,
+  footer h6 {
+    font-size: 1rem; /* Reduce el tamaño de los títulos en pantallas pequeñas */
+  }
+
+  footer p,
+  footer li {
+    font-size: 0.9rem; /* Ajusta el tamaño del texto para mejor lectura en móvil */
+  }
+}
