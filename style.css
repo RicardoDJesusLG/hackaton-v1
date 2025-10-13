@@ -33,6 +33,7 @@
  #hero .content {
             position: relative;
             z-index: 2;
+            font-family: "Poppins", serif;
         }               
         
 
@@ -58,6 +59,14 @@ h1{
     padding-bottom: 0;
     
 }
+h2{
+    font-family: "Poppins", serif;
+    font-size: 30px;
+    font-style: bold;
+    color: #01413F;
+    padding: 20px;
+    margin: 15px;
+}
 
 .navbar-color{
     background-color: #01b6a2;
@@ -68,6 +77,14 @@ h1{
     height: 3rem;
 }
 
+.nav-item{
+    font-family: "Poppins", serif;
+    font-size: 25px;
+}
+
+.d-flex{
+    font-family: "Poppins", serif;
+}
 
 /* =============FOOTER HYDRO BOOST====================== */
 
@@ -108,18 +125,43 @@ hr {
 
 /* ----- Ajustes para pantallas pequeñas (móviles) ----- */
 @media (max-width: 576px) {
-  footer .container {
+    footer .container {
     padding-left: 1rem;  /* Reduce el padding lateral para aprovechar mejor el espacio */
     padding-right: 1rem;
-  }
+    }
 
-  footer h5,
-  footer h6 {
+    footer h5,
+    footer h6 {
     font-size: 1rem; /* Reduce el tamaño de los títulos en pantallas pequeñas */
-  }
+    }
 
-  footer p,
-  footer li {
+    footer p,
+    footer li {
     font-size: 0.9rem; /* Ajusta el tamaño del texto para mejor lectura en móvil */
-  }
+    }
+}
+.container{
+    font-family: "Poppins", serif;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+.card-body{
+    padding: 20px;
+    margin: 15px;
+    font-family: "Poppins", serif;
+}
+.card-title{
+    color: #F11B34;
+    font-style: bold;
+}
+.card-text{
+    font-size: 12px;
+}
+.btn-compras {
+    font-size: 15px;
 }
