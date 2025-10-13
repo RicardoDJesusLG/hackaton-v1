@@ -19,3 +19,12 @@ h1{
     padding-bottom: 0;
     
 }
+
+.navbar-color{
+    background-color: #01b6a2;
+}
+
+#logo-navbar{
+    width: 100%;
+    height: 3rem;
+}
