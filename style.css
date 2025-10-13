@@ -1,3 +1,42 @@
+
+/* ESTILOS PARA LA SECCIÓN HERO */
+#hero {
+            position: relative;
+            height: 100vh; /* La clave para el centrado vertical */
+            overflow: hidden;
+        }
+
+ /* Estilos para el video de fondo */
+#hero-video {          
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: 0;
+            transform: translateX(-50%) translateY(-50%);
+        }        
+/* Capa oscura para que el texto resalte */
+#hero .overlay { 
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.5); 
+            z-index: 1;
+        }       
+
+ /* Contenedor del texto */       
+ #hero .content {
+            position: relative;
+            z-index: 2;
+        }               
+        
+
+
 * {
     margin: 0;
     padding: 0;
