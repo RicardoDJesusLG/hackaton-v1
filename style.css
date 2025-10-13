@@ -137,3 +137,93 @@ hr {
     font-size: 0.9rem; /* Ajusta el tamaño del texto para mejor lectura en móvil */
   }
 }
+
+/* Color Negro (#000000) para el icono de Anterior */
+.carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+/* Color Negro (#000000) para el icono de Siguiente */
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+/* Opcional: Cambiar el color de fondo de los botones de control para mayor visibilidad (gris oscuro en este caso) */
+.carousel-control-prev,
+.carousel-control-next {
+    background-color: rgba(0, 0, 0, 0.2); /* Fondo gris semi-transparente */
+    border-radius: 4px; /* Opcional: bordes redondeados */
+    width: 55px; /* Opcional: Ancho para que el botón no sea de borde a borde */
+    height: 100%;
+}
+
+/* Asegura que las imágenes se adapten al 100% de su contenedor de columna */
+.img_cards {
+    width: 100%;
+    height: auto;
+    /* Si tenías un estilo global que las obligaba a apilarse (como display: block; con un ancho fijo), elimínalo o sobrescríbelo. */
+}
+
+/* Opcional: Centra el contenido de la tarjeta y añade espacio inferior */
+.cards.products {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px; 
+}
+
+/* 1. Definir el tamaño y centrar verticalmente los botones de control */
+.carousel-control-prev,
+.carousel-control-next {
+    /* Define un ancho y alto más pequeño para todo el botón (el área que se puede clickear) */
+    width: 50px;  /* Ajusta el ancho según lo pequeño que lo desees */
+    height: 50px; /* Ajusta el alto según lo pequeño que lo desees */
+    
+    /* Centrar verticalmente el botón dentro del carrusel */
+    top: 50%; /* Mueve el botón al 50% de la altura del carrusel */
+    transform: translateY(-50%); /* Ajusta el botón hacia arriba en la mitad de su propia altura */
+    
+    /* Quitar el fondo por defecto (si lo tiene) y usar un color semitransparente para que sean visibles */
+     
+    border-radius: 20%; /* Los hace circulares (opcional) */
+    opacity: 0.8; /* Ligeramente transparente */
+}
+
+/* 2. Ajustar la posición horizontal para que no se peguen al borde */
+.carousel-control-prev {
+    left: 0px; /* Separar del borde izquierdo */
+}
+
+.carousel-control-next {
+    right: 0px; /* Separar del borde derecho */
+}
+
+/* 3. Asegurar que los iconos de flecha dentro de los botones se vean bien escalados */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    /* Ajusta el tamaño de la flecha interna */
+    width: 15px; /* Ajusta este valor */
+    height: 15px; /* Ajusta este valor */
+    
+    /* Sobrescribir el estilo de Bootstrap para que se centren correctamente */
+    background-size: 100% 100%;
+    
+}
+
+/* Color Blanco (#ffffff) para el icono de Anterior */
+.carousel-control-prev-icon {
+    /* El código SVG se actualiza para usar 'fill=%23fff' (Blanco) */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+/* Color Blanco (#ffffff) para el icono de Siguiente */
+.carousel-control-next-icon {
+    /* El código SVG se actualiza para usar 'fill=%23fff' (Blanco) */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+/* Opcional: Si mantienes los controles con fondo pequeño, asegúrate de que el fondo del botón sea oscuro para el contraste */
+.carousel-control-prev,
+.carousel-control-next {
+    background-color: rgba(1, 65, 63, 0.774); /* Fondo gris oscuro semi-transparente */
+    border-radius: 50%; 
+}
