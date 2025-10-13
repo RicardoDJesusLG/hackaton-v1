@@ -65,4 +65,62 @@ document.addEventListener('DOMContentLoaded', () => {
             titulo.textContent = `Equipo recomendado para ${decodeURIComponent(deporteSeleccionado)}`;
         }
     }
+})
+
+
+const botonesCarrito = document.querySelectorAll('.btn.compras');
+
+// Recorre cada botón y agrega evento click
+botonesCarrito.forEach((boton) => {
+    boton.addEventListener('click', (event) => {
+        event.preventDefault(); // evita que el enlace recargue la página
+        alert("¡Has agregado una MisteryBox al carrito!"); // mensaje provisional
+        console.log("⚡ Click detectado en 'Agregar al carrito'");
+    });
 });
+
+
+
+
+
+/*
+
+// FUNCIONALIDAD DEL CARRITO  
+
+// Array para almacenar los productos añadidos al carrito
+let carrito = [];
+
+// Selecciona el span donde se mostrará el contador
+const contadorCarrito = document.getElementById('cart-count');
+
+// Selecciona todos los botones de compra
+const botonesCarrito = document.querySelectorAll('.btn.compras');
+
+// Recorre cada botón y agrega evento click
+botonesCarrito.forEach((boton, index) => {
+    boton.addEventListener('click', (event) => {
+        event.preventDefault();
+
+        // Obtiene la card asociada al botón
+        const card = boton.closest('.cards');
+
+        // Crea un objeto producto
+        const producto = {
+            id: index + 1,
+            nombre: card.querySelector('.card-title')?.textContent || "Sin nombre",
+            descripcion: card.querySelector('.card-text')?.textContent || "Sin descripción",
+            imagen: card.querySelector('img')?.src || "",
+            precio: "Por definir" // puedes agregar luego un precio
+        };
+
+        // Agrega el producto al array del carrito
+        carrito.push(producto);
+
+        // Actualiza el contador en el DOM
+        contadorCarrito.textContent = carrito.length;
+
+        // Debug: muestra en consola el carrito completo
+        console.log("Carrito actualizado:", carrito);
+    });
+});
+*/
