@@ -1,3 +1,42 @@
+
+/* ESTILOS PARA LA SECCIÓN HERO */
+#hero {
+            position: relative;
+            height: 100vh; /* La clave para el centrado vertical */
+            overflow: hidden;
+        }
+
+ /* Estilos para el video de fondo */
+#hero-video {          
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: 0;
+            transform: translateX(-50%) translateY(-50%);
+        }        
+/* Capa oscura para que el texto resalte */
+#hero .overlay { 
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.5); 
+            z-index: 1;
+        }       
+
+ /* Contenedor del texto */       
+ #hero .content {
+            position: relative;
+            z-index: 2;
+        }               
+        
+
+
 * {
     margin: 0;
     padding: 0;
@@ -19,23 +58,68 @@ h1{
     padding-bottom: 0;
     
 }
-.products {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 20px;
-    justify-content: center;
+
+.navbar-color{
+    background-color: #01b6a2;
 }
-.cards {
-    border: none;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    transition: transform 0.2s;
-    text-align: center;
-    padding: 10px;
-}
-.img_cards {
-    border-radius: 10px 10px 0 0;
+
+#logo-navbar{
     width: 100%;
-    height: auto;
-    align-items: center;
+    height: 3rem;
+}
+
+
+/* =============FOOTER HYDRO BOOST====================== */
+
+/* ----- Color de fondo principal del footer ----- */
+.bg-hydro {
+  background-color: #01413F; /* Verde oscuro característico de la marca Hydro Boost */
+}
+
+/* ----- Estilos generales de texto y enlaces ----- */
+footer a,
+footer span {
+  color: #ffffff; /* Todo el texto y los enlaces dentro del footer serán blancos */
+}
+
+/* ----- Títulos de secciones dentro del footer ----- */
+footer h5,
+footer h6 {
+  font-weight: 600; /* Negrita media para destacar los encabezados */
+  text-transform: uppercase; /* Convierte los títulos a mayúsculas */
+}
+
+/* ----- Separación entre los elementos de lista (categorías, por ejemplo) ----- */
+footer ul li {
+  margin-bottom: 4px; /* Espacio inferior entre cada ítem de lista */
+}
+
+/* ----- Ajustes generales para párrafos y listas ----- */
+footer p,
+footer li {
+  line-height: 1.4; /* Mejora la legibilidad del texto dentro del footer */
+  margin-bottom: 0.3rem; /* Espaciado uniforme entre párrafos */
+}
+
+/* ----- Estilo de la línea divisoria superior del pie de página ----- */
+hr {
+  border-color: rgba(255, 255, 255, 0.3); /* Línea sutil en tono blanco translúcido */
+}
+
+/* ----- Ajustes para pantallas pequeñas (móviles) ----- */
+@media (max-width: 576px) {
+  footer .container {
+    padding-left: 1rem;  /* Reduce el padding lateral para aprovechar mejor el espacio */
+    padding-right: 1rem;
+  }
+
+  footer h5,
+  footer h6 {
+    font-size: 1rem; /* Reduce el tamaño de los títulos en pantallas pequeñas */
+  }
+
+  footer p,
+  footer li {
+    font-size: 0.9rem; /* Ajusta el tamaño del texto para mejor lectura en móvil */
+  }
 }

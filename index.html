@@ -13,11 +13,70 @@
 
 </head>
 <body>
-    <header></header>
+<!--AQUI VA NAVBAR-->
+    <nav class="navbar navbar-expand-lg navbar-color">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img id = "logo-navbar" src="./imagenes/logo sin fondo.png" alt="logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Lo + nuevo</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#">Ofertas</a>
+            </li>
+
+
+        </ul>
+        <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-outline-success" type="submit">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="52"
+                    height="52"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#f11b34"
+                    stroke-width="1.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    >
+                    <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                    <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                    <path d="M17 17h-11v-14h-2" />
+                    <path d="M6 5l14 1l-1 7h-13" />
+                </svg>
+            </button>
+        </form>
+        </div>
+    </div>
+    </nav>
+<!--AQUI VA NAVBAR-->
+    <header id="hero">
+        
+        <div class="overlay"></div>
+        <video playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop" id="hero-video">
+            <source src="video boost.mp4" type="video/mp4">
+        </video>
+        <div class="container h-100 content d-flex align-items-center justify-content-center text-center text-white">
+            <div>
+                <h1 class="display-3 fw-bold">Conquista las Olas. Domina las Profundidades.</h1>
+                <p class="lead my-4">El equipo de alto rendimiento que necesitas para tu próxima aventura acuática.</p>
+                <a href="#asistente" class="btn btn-primary btn-lg">ENCUENTRA TU EQUIPO IDEAL</a>
+            </div>
+        </div>
+    </header>
     <main>
+
+
+
+
         <div>
-            <h1>Hydro</h1>
-            <h1>Boost</h1>
+ 
         </div>
         <section>
             <h2>Lo + vendido</h2>
@@ -171,9 +230,68 @@
         <section></section>
         <section></section>
     </main>
-    <footer></footer>
+    <!-- ====== FOOTER Hydro Boost ====== -->
+<footer class="footer bg-hydro text-light pt-5 pb-3" aria-label="Pie de página">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <!-- Sección: Sobre la marca -->
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold text-uppercase">Hydro Boost</h5>
+        <p class="small">
+          Tienda deportiva especializada en productos que potencian tu rendimiento y energía. 
+          Hidratación, fuerza y estilo en un solo lugar.
+        </p>
+      </div>
+
+      <!-- Sección: Categorías -->
+      <div class="col-6 col-md-3">
+        <h6 class="text-uppercase">Categorías</h6>
+        <ul class="list-unstyled small mb-0">
+          <li>Ropa deportiva</li>
+          <li>Suplementos</li>
+          <li>Accesorios</li>
+          <li>Calzado</li>
+        </ul>
+      </div>
+
+      <!-- Sección: Contacto rápido -->
+      <div class="col-6 col-md-3">
+        <h6 class="text-uppercase">Contacto rápido</h6>
+        <p class="small mb-1">
+          📧 <span>soportehydro@gmail.com</span>
+        </p>
+        <p class="small mb-0">🕘 Lun-Vie: 9:00 - 18:00 (hora local)</p>
+      </div>
+
+      <!-- Sección: Redes (solo visual, sin enlaces) -->
+      <div class="col-12 col-md-2">
+        <h6 class="text-uppercase">Síguenos</h6>
+        <p class="small mb-0">Facebook</p>
+        <p class="small mb-0">Instagram</p>
+      </div>
+    </div>
+
+    <hr class="border-light opacity-50 my-4">
+
+    <!-- Sección: Derechos de autor -->
+    <div class="text-center small">
+      <p class="mb-1">
+        Derechos de Autor · Protección de la marca.  
+        © 2025 Hydro Boost. Todos los derechos reservados.
+      </p>
+      <p class="mb-0">
+        Desarrollado por:
+        <strong>Paola Castillo, Joana Barbosa, Ricardo de Jésus y Hugo Hernández</strong>
+      </p>
+    </div>
+  </div>
+</footer>
+<!-- ====== FIN FOOTER ====== -->
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <script src="./scripts.js"></script>
+
+    
 </body>
 </html>
