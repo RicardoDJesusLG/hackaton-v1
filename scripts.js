@@ -68,7 +68,24 @@ document.addEventListener('DOMContentLoaded', () => {
 })
 
 
-// FUNCIONALIDAD DEL CARRITO
+const botonesCarrito = document.querySelectorAll('.btn.compras');
+
+// Recorre cada botón y agrega evento click
+botonesCarrito.forEach((boton) => {
+    boton.addEventListener('click', (event) => {
+        event.preventDefault(); // evita que el enlace recargue la página
+        alert("¡Has agregado una MisteryBox al carrito!"); // mensaje provisional
+        console.log("⚡ Click detectado en 'Agregar al carrito'");
+    });
+});
+
+
+
+
+
+/*
+
+// FUNCIONALIDAD DEL CARRITO  
 
 // Array para almacenar los productos añadidos al carrito
 let carrito = [];
@@ -106,3 +123,4 @@ botonesCarrito.forEach((boton, index) => {
         console.log("Carrito actualizado:", carrito);
     });
 });
+*/
