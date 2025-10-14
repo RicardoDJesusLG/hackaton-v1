@@ -2,7 +2,7 @@
 
 Colaboradores:
 
-Paola Castillo
-Joana Barbosa
-Hugo Hernández
+Paola Castillo, 
+Joana Barbosa, 
+Hugo Hernández, 
 Ricardo Luna
