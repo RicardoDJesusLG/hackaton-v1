@@ -135,7 +135,7 @@
         </div>
 
         <section id="Lovendido">
-            <h2>Lo + vendido</h2>
+            <h2 class="centrar-texto">Lo + vendido</h2>
                 <div class="products">
                     
                     
@@ -146,42 +146,30 @@
 
 
 
-            <div class="container">
-                <div class="col-12 col-md-8 mx-auto"> 
+            <div class="container-fluid">
+                <div class="col-12 col-md-12 mx-auto"> 
 
             <!--carousel-->
                     <div id="carouselExampleIndicators" class="carousel slide">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
-
-                        </div>
+                        
                         <div class="carousel-inner">
                             <div class="carousel-item active">
                                 <div class="row">
                                     <div class="col-4">
                                         <div class="cards products">
                                         <img src="./img/New T.jpg" class="img_cards" alt="Kit natación" width="150px">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Arena</h5>
-                                            <p class="card-text">Kit: Traje de baño completo negro para mujer con gorra de silicona y goggles de puente fijo</p>
-                                            <a href="#" class="btn compras">Añadir al carrito
-                                            <svg
-                                            xmlns="http://www.w3.org/2000/svg"
-                                            width="32"
-                                            height="32"
-                                            viewBox="0 0 24 24"
-                                            fill="none"
-                                            stroke="#000000"
-                                            stroke-width="1"
-                                            stroke-linecap="round"
-                                            stroke-linejoin="round"
-                                        >
-                                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                            <path d="M17 17h-11v-14h-2" />
-                                            <path d="M6 5l14 1l-1 7h-13" />
-                                            </svg> </a>
+                                        <div class="container d-flex flex-column card-body">
+
+                                            <div class="container align-items-center">
+                                                <h5 class="card-title">Arena</h5>
+                                                <h6>Precio</h6>
+                                                <p class="card-text">Kit: Traje de baño completo negro para mujer con gorra de silicona y goggles de puente fijo</p>
+                                            </div>
+
+                                            <div class="container align-items-center mt-auto text-center">
+                                                <button type="button" class="btn btn-outline-primary botonCompra" onclick="agregarAlCarrito('arena-kit-mujer')">Añadir al Carrito</button>
+                                            </div>
+                                            
                                         </div>
                                         </div>
                                     </div>
@@ -189,62 +177,44 @@
                                     <div class="col-4">
                                         <div class="cards products">
                                             <img src="./img/Tabla 1.jpg" class="img_cards" alt="Tabla de surf" width="150px">
-                                            <div class="card-body">
-                                                <h5 class="card-title">Scott Burke</h5>
-                                                <p class="card-text">Tabla de surf X10 adulto</p>
-                                                <a href="#" class="btn compras">Añadir al carrito
-                                                <svg
-                                                xmlns="http://www.w3.org/2000/svg"
-                                                width="32"
-                                                height="32"
-                                                viewBox="0 0 24 24"
-                                                fill="none"
-                                                stroke="#000000"
-                                                stroke-width="1"
-                                                stroke-linecap="round"
-                                                stroke-linejoin="round"
-                                            >
-                                                <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                                <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                                <path d="M17 17h-11v-14h-2" />
-                                                <path d="M6 5l14 1l-1 7h-13" />
-                                                </svg> </a>
+                                            <div class="container d-flex flex-column card-body">
+
+                                                <div class="container align-items">
+                                                    <h5 class="card-title">Scott Burke</h5>
+                                                    <h6>Precio</h6>
+                                                    <p class="card-text">Tabla de surf X10 adulto</p>
+                                                </div>
+
+                                                <div class="container align-items-center mt-auto text-center">
+                                                    <button type="button" class="btn btn-outline-primary botonCompra" onclick="agregarAlCarrito('scott-burke-tabla')">Añadir al carrito</button>
+                                                </div>
+
                                             </div>
                                         </div>
                                     </div>
                                     <div class="col-4">
                                         <div class="cards products">
                                             <img src="./img/Traje H.jpg" class="img_cards" alt="Traje de baño para hombre" width="150px">
-                                            <div class="card-body">
-                                                <h5 class="card-title">Arena</h5>
-                                                <p class="card-text">Bermudas de natación cortas rojo para hombre</p>
-                                                <a href="#" class="btn compras">Añadir al carrito
-                                                <svg
-                                                xmlns="http://www.w3.org/2000/svg"
-                                                width="32"
-                                                height="32"
-                                                viewBox="0 0 24 24"
-                                                fill="none"
-                                                stroke="#000000"
-                                                stroke-width="1"
-                                                stroke-linecap="round"
-                                                stroke-linejoin="round"
-                                            >
-                                                <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                                <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                                <path d="M17 17h-11v-14h-2" />
-                                                <path d="M6 5l14 1l-1 7h-13" />
-                                            </svg> </a>
+                                            <div class="container d-flex flex-column card-body">
+
+                                                <div class="container align-items">
+                                                    <h5 class="card-title">Arena</h5>
+                                                    <h6>Precio</h6>
+                                                    <p class="card-text">Bermudas de natación cortas rojo para hombre</p>
+                                                </div>
+
+                                                <div class="container align-items-center mt-auto text-center">
+                                                    <button type="button" class="btn btn-outline-primary botonCompra" onclick="agregarAlCarrito('arena-bermudas-hombre')">Añadir al carrito</button>
+                                                </div>
+
                                             </div>
                                         </div>
 
                                     </div>
                                     </div>
+                                    
                                 </div>
                                 
-
-
-
 
 
                             <div class="carousel-item">
@@ -254,26 +224,18 @@
                                 
                                         <div class="cards products">
                                             <img src="./img/Gorra H.jpg" class="img_cards" alt="Gorra natación unisex" width="150px">
-                                            <div class="card-body">
-                                                <h5 class="card-title">Nabaiji</h5>
-                                                <p class="card-text">Gorra natación azul revestida silicón talla M</p>
-                                                <a href="#" class="btn compras">Añadir al carrito
-                                                <svg
-                                                xmlns="http://www.w3.org/2000/svg"
-                                                width="32"
-                                                height="32"
-                                                viewBox="0 0 24 24"
-                                                fill="none"
-                                                stroke="#000000"
-                                                stroke-width="1"
-                                                stroke-linecap="round"
-                                                stroke-linejoin="round"
-                                            >
-                                                <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                                <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                                <path d="M17 17h-11v-14h-2" />
-                                                <path d="M6 5l14 1l-1 7h-13" />
-                                                </svg> </a>
+                                            <div class="container d-flex flex-column card-body">
+
+                                                <div class="container align-items">
+                                                    <h5 class="card-title">Nabaiji</h5>
+                                                    <h6>Precio</h6>
+                                                    <p class="card-text">Gorra natación azul revestida silicón talla M</p>
+                                                </div>
+
+                                                <div class="container align-items-center mt-auto text-center">
+                                                    <button type="button" class="btn btn-outline-primary botonCompra" onclick="agregarAlCarrito('nabaiji-gorra')">Añadir al carrito</button>
+                                                </div>
+
                                             </div>
                                         </div>
                                     </div>
@@ -281,26 +243,18 @@
 
                                         <div class="cards products">
                                             <img src="./img/Goggles.jfif" class="img_cards" alt="Goggles con cristales espejo" width="150px">
-                                            <div class="card-body">
-                                                <h5 class="card-title">Speedo</h5>
-                                                <p class="card-text">Lentes de natación con cristales de espejo unitalla</p>
-                                                <a href="#" class="btn compras">Añadir al carrito
-                                                <svg
-                                                xmlns="http://www.w3.org/2000/svg"
-                                                width="32"
-                                                height="32"
-                                                viewBox="0 0 24 24"
-                                                fill="none"
-                                                stroke="#000000"
-                                                stroke-width="1"
-                                                stroke-linecap="round"
-                                                stroke-linejoin="round"
-                                            >
-                                                <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                                <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                                <path d="M17 17h-11v-14h-2" />
-                                                <path d="M6 5l14 1l-1 7h-13" />
-                                                </svg> </a>
+                                            <div class="container d-flex flex-column card-body">
+
+                                                <div class="container align-items">
+                                                    <h5 class="card-title">Speedo</h5>
+                                                    <h6>Precio</h6>
+                                                    <p class="card-text">Lentes de natación con cristales de espejo unitalla</p>
+                                                </div>
+
+                                                <div class="container align-items-center mt-auto text-center">
+                                                    <button type="button" class="btn btn-outline-primary botonCompra" onclick="agregarAlCarrito('speedo-goggles')">Añadir al carrito</button>
+                                                </div>
+
                                             </div>
                                         </div>
 
@@ -308,33 +262,25 @@
                                     <div class="col-4">
                                         <div class="cards products">
                                             <img src="./img/Traje M.jpg" class="img_cards" alt="Traje de baño rojo para mujer" width="150px">
-                                            <div class="card-body">
-                                            <h5 class="card-title">Fullsand</h5>
-                                            <p class="card-text">Traje de baño de natación rojo para mujer</p>
-                                            <a href="#" class="btn compras">Añadir al carrito
-                                            <svg
-                                            xmlns="http://www.w3.org/2000/svg"
-                                            width="32"
-                                            height="32"
-                                            viewBox="0 0 24 24"
-                                            fill="none"
-                                            stroke="#000000"
-                                            stroke-width="1"
-                                            stroke-linecap="round"
-                                            stroke-linejoin="round"
-                                        >
-                                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-                                            <path d="M17 17h-11v-14h-2" />
-                                            <path d="M6 5l14 1l-1 7h-13" />
-                                            </svg> </a>
+                                            <div class="container d-flex flex-column card-body">
+                                            
+                                            <div class="container align-items">
+                                                    <h5 class="card-title">Fullsand</h5>
+                                                    <h6>Precio</h6>
+                                                    <p class="card-text">Traje de baño de natación rojo para mujer</p>
+                                                </div>
+
+                                                <div class="container align-items-center mt-auto text-center">
+                                                    <button type="button" class="btn btn-outline-primary botonCompra" onclick="agregarAlCarrito('fullsand-traje-mujer')">Añadir al carrito</button>
+                                            </div>
+
                                             </div>
                                         </div>
                                     </div>
                                     </div>
                                     
                                 </div>
-
+                                
                                 
 
 
@@ -344,6 +290,11 @@
                             
 
                                 
+                        </div>
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+
                         </div>
                         <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
                             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -363,9 +314,11 @@
         </section>
         <!--Ofertas-->
         <section id="Ofertas">
-            <h2>Nuestras ofertas</h2>
-            <div style="text-align: center">
-                <img src="./img/user.jpg" alt="Oferton" width="800px">
+            <h2 class="centrar-texto">Nuestras ofertas</h2>
+            <div class="container-fluid d-flex text-center">
+                <div class="container align-items-center justify-content-center">
+                    <img class = "ofertasIMG"src="./img/user.jpg" alt="Oferton">
+                </div>
 
             </div>
         </section>
@@ -433,6 +386,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <script src="./scripts.js"></script>
+    
 
     
 </body>

@@ -1,5 +1,10 @@
+header{
+    height: 100%;
+    max-height: 600px;
+}
 
 /* ESTILOS PARA LA SECCIÓN HERO */
+
 #hero {
             position: relative;
             height: 100vh; /* La clave para el centrado vertical */
@@ -82,7 +87,9 @@ h2{
     padding: 20px;
     margin: 15px;
 }
-
+.navbar {
+    font-family: "Poppins", sans-serif !important;
+}
 .navbar-color{
     background-color: #01b6a2;
 }
@@ -99,6 +106,8 @@ h2{
 
 .d-flex{
     font-family: "Poppins", serif;
+    font-size: 25px; 
+
 }
 
 /* =============FOOTER HYDRO BOOST====================== */
@@ -176,6 +185,25 @@ hr {
 }
 .card-text{
     font-size: 12px;
+    
+    /* === PROPIEDADES CLAVE PARA LIMITAR LÍNEAS === */
+    /* 1. Ocultar el texto que excede el contenedor */
+    overflow: hidden; 
+    
+    /* 2. Mostrar puntos suspensivos (...) al final del texto */
+    text-overflow: ellipsis; 
+    
+    /* 3. CLAVE: Forzar la compresión del texto en una caja flexible */
+    display: -webkit-box;
+    -webkit-line-clamp: 3; /* AJUSTAR: El número máximo de líneas que quieres mostrar (Ej: 3) */
+    -webkit-box-orient: vertical;
+    
+    /* 4. Asegurar que este elemento pueda crecer/encogerse dentro de card-body */
+    flex-shrink: 1;
+    flex-grow: 0;
+    
+    /* 5. Asegurar un poco de margen inferior para separación del botón */
+    margin-bottom: 5px; 
 }
 .btn-compras {
     font-size: 15px;
@@ -192,9 +220,15 @@ hr {
     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
 }
 
+.carousel-indicators{
+    background-color: #66666657;
+    border-radius: 3px;
+    
+}
+
 /* Opcional: Cambiar el color de fondo de los botones de control para mayor visibilidad (gris oscuro en este caso) */
 .carousel-control-prev,
-.carousel-control-next {
+.carousel-control-next,{
     background-color: rgba(0, 0, 0, 0.2); /* Fondo gris semi-transparente */
     border-radius: 4px; /* Opcional: bordes redondeados */
     width: 55px; /* Opcional: Ancho para que el botón no sea de borde a borde */
@@ -203,9 +237,21 @@ hr {
 
 /* Asegura que las imágenes se adapten al 100% de su contenedor de columna */
 .img_cards {
+    /* Mantiene el 100% del ancho del contenedor, pero... */
     width: 100%;
+    
+    /* ¡CLAVE! Limita la altura máxima de la imagen para que no se expanda demasiado */
+    max-height: 350px; /* Ajusta este valor (e.g., 300px, 400px) a tu gusto */
     height: auto;
-    /* Si tenías un estilo global que las obligaba a apilarse (como display: block; con un ancho fijo), elimínalo o sobrescríbelo. */
+    
+    /* Asegura que la imagen esté centrada */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+    /* Asegura que la imagen no se recorte de forma extraña */
+    object-fit: contain;     
+
 }
 
 /* Opcional: Centra el contenido de la tarjeta y añade espacio inferior */
@@ -274,4 +320,74 @@ hr {
 
 img{
     align-items: center;
+}
+
+.ofertasIMG {
+    width: 100%;
+    max-width: 800px;
+    padding-bottom: 50px;
+}
+
+.centrar-texto{
+    justify-content: center;
+    text-align: center;
+}
+
+/*BOTONES COMPRA*/
+.botonCompra{
+    
+}
+
+.carousel-item .row > [class*='col-'] {
+    display: flex; /* Convierte la columna en un contenedor flex */
+    flex-direction: column; /* Alinea sus contenidos verticalmente */
+}
+/* 1. Asegurar que el contenedor de la tarjeta ocupe el 100% de la altura de la columna */
+.cards.products {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px; 
+    /* ¡CLAVE! Asegura que la tarjeta ocupe toda la altura disponible de su contenedor (la columna del carrusel) */
+    height: 100%; 
+    
+    /* Configuración de Flexbox para el contenido de la tarjeta */
+    display: flex;
+    flex-direction: column;
+}
+
+/* 2. Asegurar que el cuerpo de la tarjeta crezca y empuje el botón */
+.card-body{
+    padding: 20px;
+    margin: 15px;
+    font-family: "Poppins", serif;
+    
+    /* ¡CLAVE! Permite que el cuerpo de la tarjeta ocupe todo el espacio restante antes del botón */
+    flex-grow: 1; 
+    
+    /* Configuración de Flexbox para que mt-auto en el botón funcione */
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between; /* Opcional, pero puede ayudar a distribuir el espacio */
+}
+
+@media (min-width: 768px) {
+    
+    /* CLAVE 1: Fuerza a las columnas (col-4) a tener la misma altura 
+       (el *='col-' apunta a col-4, col-6, etc.) */
+    .carousel-item .row > [class*='col-'] {
+        display: flex; /* Hace que las columnas sean flexibles */
+        flex-direction: column; 
+    }
+    
+    /* CLAVE 2: Fuerza a la tarjeta a ocupar el 100% de la altura de la columna */
+    .cards.products {
+        height: 100%; 
+    }
+
+    /* CLAVE 3: Asegurar que el contenedor de texto ocupe su lugar */
+    .card-body {
+        /* Flex-grow ya debe estar establecido a 1 en las reglas generales */
+        /* Asegura que el texto se comprima si es muy largo, no se desborde */
+        min-height: fit-content; 
+    }
 }
