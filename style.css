@@ -391,3 +391,7 @@ img{
         min-height: fit-content; 
     }
 }
+
+#main-carrito{
+    min-height: 400px;
+}
